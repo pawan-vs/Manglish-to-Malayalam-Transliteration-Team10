@@ -224,4 +224,10 @@ data/raw/
 .DS_Store
 
 # Generated processed datasets
-data/processed/*.csv
+data/processed/**/*.csv
+
+# Temporary verification directories
+data/processed/final_verification/
+data/processed/pipeline_test/
+reports/sample_verification/
+reports/pipeline_test/
